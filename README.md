@@ -1,6 +1,6 @@
 # Hey, I'm Gaurav Durgude 👋
 
-I'm a Master's in Computer Science graduate from SUNY Binghamton who sits at a rare intersection — I've written production code, broken it on purpose as a QA engineer, and used both perspectives to build software that's clean, scalable, and actually works in the real world.
+I'm a Master's in Computer Science graduate from SUNY Binghamton who sits at a rare intersection — I've written production code, broken it on purpose as a Software Engineer, and used both perspectives to build software that's clean, scalable, and actually works in the real world.
 
 I don't just build features. I think about *why* they exist, *who* uses them, and *how* they fail — then I build accordingly.
 
